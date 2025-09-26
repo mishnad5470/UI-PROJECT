@@ -6,6 +6,7 @@
 
 }
 
+
 body {
 
     width: 100%;
@@ -115,10 +116,11 @@ header {
 
 .mainchild {
     width: 232px;
-    height: auto;
+    height: 30%;
     text-align: center;
-    border-radius: 30px;
-
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 5rem;
 }
 
 .mainchild img {
